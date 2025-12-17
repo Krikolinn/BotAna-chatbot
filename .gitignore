@@ -1,0 +1,23 @@
+# Archivos de entorno
+.env
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos (opcional - puedes incluirla si quieres mostrar datos de ejemplo)
+# chatbot.db
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
